@@ -1,0 +1,7 @@
+variables:
+  resource-group: 'rg-eshoponweb-secure'
+  location: 'westus' #the name of the Azure region you want to deploy your resources
+  templateFile: '.azure/bicep/webapp.bicep'
+  subscriptionid: 'fa45b454-d49b-40f4-95de-937a4c30afef'
+  azureserviceconnection: 'azure subs' #the name of the service connection to your Azure subscription
+  webappname: 'eshoponweb-lab-secure-XXXXXX' #the globally unique name of the web app

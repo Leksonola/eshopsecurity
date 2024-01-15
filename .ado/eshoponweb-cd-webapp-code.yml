@@ -9,12 +9,12 @@ resources:
 
 
 variables:
-  resource-group: 'AZ400-EWebShop-NAME'
-  location: 'westeurope'
+  resource-group: 'rg-eshoponweb-secure'
+  location: 'westus'
   templateFile: '.azure/bicep/webapp.bicep'
-  subscriptionid: 'YOUR-SUBSCRIPTION-ID'
+  subscriptionid: 'fa45b454-d49b-40f4-95de-937a4c30afef'
   azureserviceconnection: 'azure subs'
-  webappname: 'az400-webapp-NAME'
+  webappname: 'eshoponweb-lab-secure-121991'
   # webappname: 'webapp-windows-eshop'
   
 
